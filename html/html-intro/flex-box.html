@@ -1,0 +1,49 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+    <title>flex box example</title>
+    </head>
+    <body>
+        <div style="
+            display:flex;
+            
+            ">
+            <div style="background-color:lightblue; width:200px;">
+                200px;
+            </div>
+            <div style="background-color:lightpink; width:75px;">75px</div>
+        </div>
+
+
+        <div style="display:flex; margin-top: 20px;">
+            <div style="background-color:lightblue;width: 50px;">item1</div>
+            <div style="background-color: lightpink;flex:1;">item2</div>
+            <div style="background-color: lightblue;width:75px">item3</div>
+        </div>
+
+        <div style="display: flex; justify-content:space-between; margin-top:20px">
+            <div style="background-color: lightpink;">item1</div>
+            <div style="background-color:lightpink">item2</div>
+            <div style="background-color: lightpink;">item3</div>
+            <div style="background-color: lightpink;">item4</div>
+        </div>
+
+        <div style=" display: flex; align-items:center; border-color:gray; border-width:2px; border-style:solid; height:50px; margin-top:20px;  justify-content:space-between;">
+            <div style="background-color: lightpink;">item1</div>
+            <div style="background-color: lightpink;">item2</div>
+        </div>
+
+        <div style="display:flex; flex-direction:row; background-color: blueviolet;height:50px; ">
+            <div style=" background-color: blueviolet; width: 100px;display:flex;align-items:center; padding:10px;">
+                <button style="border:none; color:white; background-color: blueviolet;">Home</button>
+            </div>
+               
+            <div style="display:flex; align-items: center; background-color:blueviolet;  flex:1; max-width:1000px;">
+                <input style="padding-left:15px;flex:1; height:28px; border-radius:15px; border-style:solid ;" type="text" placeholder="Search">
+            </div >
+            <div style="display:flex; background-color:blueviolet;flex:1;justify-content:end; align-items: center; padding-right:5px; ">
+                <button style="padding-top:10px; padding-bottom: 10px;padding-left: 15px;padding-right:15px; border-radius:5px; border-color:white; border-style:solid; color:white; background-color: blueviolet;border-width:1px;">Download</button>
+            </div>
+        </div>
+    </body>
+</html>
